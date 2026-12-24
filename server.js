@@ -4,7 +4,7 @@ const path = require("path");
 
 const app = express();
 app.use(express.json({limit:"10kb"}));
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(__dirname));
 
 app.post("/api/submit", async (req, res) => {
   const { yourName, crushName, score } = req.body || {};
