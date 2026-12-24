@@ -1,0 +1,8 @@
+{
+  "name": "crush-love-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A playful love calculator with consent-based Telegram notifications",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}

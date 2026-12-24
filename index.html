@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160f25">
+  <title>Love Meter — Crush Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <div class="topline"><span class="spark">✦</span> THE UNOFFICIAL LOVE LAB <span class="spark">✦</span></div>
+    <section class="card">
+      <div class="heart-wrap" aria-hidden="true"><div class="heart">♥</div><span class="orbit o1">✦</span><span class="orbit o2">♡</span></div>
+      <p class="eyebrow">A LITTLE CURIOSITY NEVER HURT</p>
+      <h1>Love <em>Meter</em></h1>
+      <p class="intro">Two names. One very unserious calculation. 💘</p>
+      <form id="love-form">
+        <label for="yourName">Your name</label>
+        <input id="yourName" name="yourName" maxlength="40" placeholder="Type your name" autocomplete="given-name" required>
+        <label for="crushName">Your crush's name</label>
+        <input id="crushName" name="crushName" maxlength="40" placeholder="Type their name" required>
+        <label class="consent">
+          <input id="consent" type="checkbox" required>
+          <span>I understand that both names will be sent to the site owner's Telegram when I calculate.</span>
+        </label>
+        <button id="submit" type="submit">Calculate the vibes <span>♡</span></button>
+      </form>
+      <section id="result" class="result" aria-live="polite" hidden>
+        <div class="result-label">YOUR TOTALLY UNOFFICIAL SCORE</div>
+        <div class="score"><span id="percent">--</span><small>%</small></div>
+        <p id="message"></p>
+        <a class="instagram-link" href="https://www.instagram.com/Jerxon._william/" target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">◎</span> Find the owner on Instagram
+        </a>
+        <button id="again" class="again" type="button">Try another pair ↗</button>
+      </section>
+      <p id="status" class="status" role="status"></p>
+      <p class="disclaimer">Just for fun — this score doesn't predict anyone's feelings. Real feelings can only be known through honest, respectful communication.</p>
+    </section>
+    <footer>MADE WITH ✦ AND A LITTLE DRAMA</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
